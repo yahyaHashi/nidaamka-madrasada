@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner-editorial.webp" alt="Editorial magazine-style banner: three children reading Qur'ans on wooden book stands beneath a cream arch on a cobalt panel, beside the Didot title Nidaamka Madrasada" width="100%" />
+  <img src="docs/banner-green-gold.webp" alt="Green and gold gradient banner: Every register. Every lesson. beside a tilted phone showing the Nidaamka Madrasada teacher dashboard" width="100%" />
 </p>
 
 <p align="center">
