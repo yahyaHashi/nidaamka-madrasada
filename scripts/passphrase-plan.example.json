@@ -1,0 +1,4 @@
+[
+  { "username": "teacher1", "role": "teacher", "passphrase": "replace-with-a-strong-passphrase" },
+  { "username": "maamulaha", "role": "admin", "passphrase": "replace-with-a-strong-passphrase", "aliases": ["admin"] }
+]

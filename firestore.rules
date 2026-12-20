@@ -1,0 +1,103 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function userDocPath(schoolId) {
+      return /databases/$(database)/documents/schools/$(schoolId)/users/$(request.auth.uid);
+    }
+
+    function userExists(schoolId) {
+      return signedIn() && exists(userDocPath(schoolId));
+    }
+
+    function userData(schoolId) {
+      return get(userDocPath(schoolId)).data;
+    }
+
+    function userRole(schoolId) {
+      return userExists(schoolId) ? userData(schoolId).role : null;
+    }
+
+    function isAdmin(schoolId) {
+      return userRole(schoolId) == "admin";
+    }
+
+    function isTeacher(schoolId) {
+      return userRole(schoolId) == "teacher";
+    }
+
+    function teacherOwnsClass(schoolId, classId) {
+      return isTeacher(schoolId) && (
+        classId == userData(schoolId).fasalkaId ||
+        classId == userData(schoolId).classId ||
+        (userData(schoolId).classIds is list && classId in userData(schoolId).classIds)
+      );
+    }
+
+    match /schools/{schoolId} {
+      allow read: if userExists(schoolId);
+      allow write: if isAdmin(schoolId);
+
+      match /public_usernames/{usernameLower} {
+        allow get: if true;
+        allow list: if false;
+        allow create, update, delete: if isAdmin(schoolId);
+      }
+
+      match /users/{uid} {
+        allow get: if signedIn() && (request.auth.uid == uid || isAdmin(schoolId));
+        allow list: if isAdmin(schoolId);
+        allow create, update, delete: if isAdmin(schoolId);
+      }
+
+      match /classes/{classId} {
+        allow read: if userExists(schoolId);
+        allow create, update, delete: if isAdmin(schoolId);
+      }
+
+      match /teachers/{teacherId} {
+        allow read: if userExists(schoolId);
+        allow create, update, delete: if isAdmin(schoolId);
+      }
+
+      match /students/{studentId} {
+        allow read: if userExists(schoolId);
+        allow create, update, delete: if isAdmin(schoolId);
+      }
+
+      match /attendance/{recordId} {
+        allow read: if isAdmin(schoolId) || isTeacher(schoolId);
+
+        allow create: if isAdmin(schoolId) ||
+          teacherOwnsClass(schoolId, request.resource.data.classId);
+
+        allow update: if isAdmin(schoolId) ||
+          (teacherOwnsClass(schoolId, resource.data.classId) &&
+           request.resource.data.classId == resource.data.classId);
+
+        allow delete: if isAdmin(schoolId);
+      }
+
+      match /lesson_logs/{recordId} {
+        allow read: if isAdmin(schoolId) || isTeacher(schoolId);
+
+        allow create: if isAdmin(schoolId) ||
+          teacherOwnsClass(schoolId, request.resource.data.classId);
+
+        allow update: if isAdmin(schoolId) ||
+          (teacherOwnsClass(schoolId, resource.data.classId) &&
+           request.resource.data.classId == resource.data.classId);
+
+        allow delete: if isAdmin(schoolId);
+      }
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

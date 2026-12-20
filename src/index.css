@@ -1,0 +1,283 @@
+@import "tailwindcss";
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100dvh;
+  line-height: 1.45;
+  color: #0f172a;
+  background: #000000;
+}
+
+button,
+a,
+[role="button"],
+input[type="button"],
+input[type="submit"],
+input[type="reset"],
+input[type="checkbox"],
+input[type="radio"],
+input[type="date"],
+input[type="search"],
+select,
+summary,
+.interactive-cursor,
+[data-clickable="true"] {
+  cursor: pointer;
+}
+
+button,
+[role="button"],
+input,
+select,
+textarea,
+a {
+  -webkit-tap-highlight-color: rgba(212, 175, 55, 0.2);
+}
+
+button,
+[role="button"],
+input[type="button"],
+input[type="submit"],
+input[type="reset"],
+input[type="checkbox"],
+input[type="radio"],
+select {
+  min-height: 44px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="search"],
+input[type="date"],
+input[type="tel"],
+textarea,
+select {
+  font-size: 1rem;
+}
+
+button:active,
+[role="button"]:active,
+a:active {
+  transform: scale(0.98);
+}
+
+.interactive-row,
+[data-clickable-row="true"],
+.interactive-row td,
+.interactive-row th,
+[data-clickable-row="true"] td,
+[data-clickable-row="true"] th {
+  cursor: pointer;
+}
+
+button:disabled,
+input:disabled,
+select:disabled,
+textarea:disabled,
+[aria-disabled="true"] {
+  cursor: not-allowed;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 15px;
+  }
+}
+
+.midnight-main {
+  position: relative;
+  isolation: isolate;
+  background:
+    radial-gradient(circle at 12% 14%, rgba(255, 215, 0, 0.08), transparent 32%),
+    radial-gradient(circle at 84% 22%, rgba(19, 78, 44, 0.5), transparent 44%),
+    radial-gradient(circle at 76% 76%, rgba(6, 33, 18, 0.7), transparent 48%),
+    #020d06;
+}
+
+@media (min-width: 1024px) {
+  .midnight-main::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.28;
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-size: 54px 54px;
+  }
+
+  .midnight-main::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+      radial-gradient(circle at 90% 8%, rgba(255, 215, 0, 0.14), transparent 24%),
+      radial-gradient(circle at 8% 88%, rgba(196, 163, 74, 0.1), transparent 26%);
+  }
+}
+
+.midnight-title-glow {
+  text-shadow: 0 4px 22px rgba(255, 255, 255, 0.12);
+}
+
+.midnight-date-pill {
+  border: 1px solid rgba(255, 215, 0, 0.24);
+  background: rgba(2, 13, 6, 0.72);
+  backdrop-filter: blur(14px);
+  box-shadow: inset 0 0 0 1px rgba(255, 215, 0, 0.05);
+}
+
+.midnight-refresh-btn {
+  border: 1px solid rgba(255, 215, 0, 0.65);
+  background: #ffd700;
+  box-shadow: 0 12px 26px -14px rgba(255, 215, 0, 0.95);
+}
+
+.midnight-refresh-btn:hover {
+  filter: brightness(1.03);
+  box-shadow: 0 16px 34px -16px rgba(255, 215, 0, 0.95);
+}
+
+.midnight-glass-card {
+  position: relative;
+  border: 1px solid transparent;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 22px 38px -30px rgba(0, 0, 0, 0.85);
+}
+
+.midnight-glass-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    138deg,
+    rgba(255, 215, 0, 0.68) 0%,
+    rgba(255, 215, 0, 0.25) 33%,
+    rgba(255, 255, 255, 0) 80%
+  );
+  pointer-events: none;
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+.midnight-stat-card {
+  transition: transform 220ms ease, box-shadow 220ms ease, background-color 220ms ease;
+}
+
+.midnight-stat-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 28px 52px -30px rgba(255, 215, 0, 0.42);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.midnight-card-icon {
+  position: absolute;
+  top: 1.35rem;
+  right: 1.35rem;
+  color: rgba(255, 215, 0, 0.38);
+  transition: transform 240ms ease, color 240ms ease;
+}
+
+.midnight-stat-card:hover .midnight-card-icon {
+  transform: translateY(-2px);
+  color: rgba(255, 215, 0, 0.52);
+}
+
+.midnight-gold-value {
+  color: #ffd700;
+  text-shadow: 0 0 12px rgba(255, 215, 0, 0.42);
+}
+
+.midnight-urgent-status {
+  color: #ff3b3b;
+  text-shadow: 0 0 10px rgba(255, 47, 47, 0.86);
+}
+
+.midnight-date-pill input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(82%) sepia(41%) saturate(544%) hue-rotate(355deg) brightness(101%) contrast(101%);
+}
+
+@keyframes brand-logo-float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.brand-logo-float {
+  animation: brand-logo-float 3.2s ease-in-out infinite;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+
+  .report-floating-nav {
+    display: none !important;
+  }
+
+  body.report-preview-open {
+    background: #ffffff !important;
+  }
+
+  body.report-preview-open .admin-shell > * {
+    display: none !important;
+  }
+
+  body.report-preview-open .report-preview-modal {
+    display: block !important;
+    position: static !important;
+    inset: auto !important;
+    min-height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    backdrop-filter: none !important;
+  }
+
+  body.report-preview-open .report-preview-print {
+    height: auto !important;
+    overflow: visible !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  body.report-preview-open .report-preview-page {
+    width: auto !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+  }
+
+  body.report-preview-open .report-preview-actions {
+    display: none !important;
+  }
+
+  body.report-preview-open .report-preview-page section {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+}

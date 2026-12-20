@@ -1,0 +1,54 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Local docs, student/teacher data sheets and unrelated notes (never commit)
+*.docx
+*.csv
+*.xlsx
+
+# Python cache from helper scripts
+__pycache__/
+*.pyc
+
+# Font archives (the extracted font files are committed)
+public/fonts/*.zip
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Firebase admin service account keys (never commit)
+.secrets/
+service-account*.json
+firebase-service-account*.json
+
+# Local passphrase migration plans (may contain real account details)
+scripts/passphrase-plan.json
+scripts/passphrase-plan.*.json
+!scripts/passphrase-plan.example.json
+
+# Firebase Hosting local cache
+.firebase/
