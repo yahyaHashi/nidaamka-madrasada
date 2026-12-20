@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.webp" alt="Nidaamka Madrasada — school attendance, lesson progress, and administration for Malcaamada Muscab" width="100%" />
+  <img src="docs/banner-kids.webp" alt="Illustration of three children reading Qur'ans on wooden book stands beneath a golden arch, beside the title Nidaamka Madrasada" width="100%" />
 </p>
 
 <p align="center">
