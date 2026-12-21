@@ -191,6 +191,52 @@ docs/
   screenshots/
 ```
 
+## More projects
+
+Four other products from the same workbench — an architecture studio’s digital front door, a construction company’s site, a study planner, and a local-only focus extension.
+
+<table width="100%">
+  <tr>
+    <td width="48%" valign="top">
+      <a href="https://qarniarchitects.com/"><img src="docs/projects/qarni-architects.webp" alt="Qarni Architects home page in dark mode, with a contemporary living-room render" width="100%"></a>
+      <br><br>
+      <a href="https://qarniarchitects.com/"><strong>Qarni Architects ↗</strong></a><br>
+      <sub><strong>Architecture studio website</strong> · Next.js 16 · Tailwind CSS · GSAP · <a href="https://github.com/yahyaHashi/qarni-architects-website">source</a></sub>
+      <br><br>
+      A six-route digital front door for a Hargeisa practice — service studies, a project explorer, light and dark modes, and a draggable 3D residence model.
+    </td>
+    <td width="4%"></td>
+    <td width="48%" valign="top">
+      <a href="https://www.hoobaanconstruction.com/"><img src="docs/projects/hoobaan-construction.webp" alt="Hoobaan Construction Company home page with the headline Building Your Vision" width="100%"></a>
+      <br><br>
+      <a href="https://www.hoobaanconstruction.com/"><strong>Hoobaan Construction ↗</strong></a><br>
+      <sub><strong>Construction company website</strong> · HTML · Tailwind CSS · Vanilla JS · GSAP · <a href="https://github.com/yahyaHashi/HoobaanConstructionCompany_Website">source</a></sub>
+      <br><br>
+      A five-page site for a Hargeisa builder — team, services, real project galleries, video showcases, and an “Adna Dhiso” brief that opens ready-to-send in WhatsApp.
+    </td>
+  </tr>
+  <tr><td colspan="3"><br><br></td></tr>
+  <tr>
+    <td width="48%" valign="top">
+      <a href="https://stride-chi-plum.vercel.app"><img src="docs/projects/stride-learning-planner.webp" alt="Stride dashboard with a welcome card, level, XP, streak, active course, and daily learning goal" width="100%"></a>
+      <br><br>
+      <a href="https://stride-chi-plum.vercel.app"><strong>Stride ↗</strong></a><br>
+      <sub><strong>Study planner &amp; learning community</strong> · Next.js · TypeScript · Supabase · <a href="https://github.com/yahyaHashi/stride-learning-planner">source</a></sub>
+      <br><br>
+      A calm study planner for courses on any platform — dated sessions, a focus timer, learning history, streaks, and study circles.
+    </td>
+    <td width="4%"></td>
+    <td width="48%" valign="top">
+      <a href="https://github.com/yahyaHashi/tabfreezer"><img src="docs/projects/tabfreezer.webp" alt="TabFreezer popup with a focus prompt, session lengths, and Start focus session button" width="100%"></a>
+      <br><br>
+      <a href="https://github.com/yahyaHashi/tabfreezer"><strong>TabFreezer ↗</strong></a><br>
+      <sub><strong>Local-only focus extension</strong> · WXT · TypeScript · Chrome + Firefox</sub>
+      <br><br>
+      Freeze every tab except the one you’re focusing on; the rest wait behind a calm “on ice” shield until the timer ends.
+    </td>
+  </tr>
+</table>
+
 ## Credits
 
 Built by **Yahye Abdi Hashi** — Software Engineer.
