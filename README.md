@@ -198,19 +198,19 @@ Four other products from the same workbench — an architecture studio’s digit
 <table width="100%">
   <tr>
     <td width="48%" valign="top">
-      <a href="https://qarniarchitects.com/"><img src="docs/projects/qarni-architects.webp" alt="Qarni Architects home page in dark mode, with a contemporary living-room render" width="100%"></a>
+      <a href="https://github.com/yahyaHashi/qarni-architects-website"><img src="docs/projects/qarni-architects.webp" alt="Qarni Architects home page in dark mode, with a contemporary living-room render" width="100%"></a>
       <br><br>
-      <a href="https://qarniarchitects.com/"><strong>Qarni Architects ↗</strong></a><br>
-      <sub><strong>Architecture studio website</strong> · Next.js 16 · Tailwind CSS · GSAP · <a href="https://github.com/yahyaHashi/qarni-architects-website">source</a></sub>
+      <a href="https://github.com/yahyaHashi/qarni-architects-website"><strong>Qarni Architects ↗</strong></a><br>
+      <sub><strong>Architecture studio website</strong> · Next.js 16 · Tailwind CSS · GSAP</sub>
       <br><br>
       A six-route digital front door for a Hargeisa practice — service studies, a project explorer, light and dark modes, and a draggable 3D residence model.
     </td>
     <td width="4%"></td>
     <td width="48%" valign="top">
-      <a href="https://www.hoobaanconstruction.com/"><img src="docs/projects/hoobaan-construction.webp" alt="Hoobaan Construction Company home page with the headline Building Your Vision" width="100%"></a>
+      <a href="https://github.com/yahyaHashi/HoobaanConstructionCompany_Website"><img src="docs/projects/hoobaan-construction.webp" alt="Hoobaan Construction Company home page with the headline Building Your Vision" width="100%"></a>
       <br><br>
-      <a href="https://www.hoobaanconstruction.com/"><strong>Hoobaan Construction ↗</strong></a><br>
-      <sub><strong>Construction company website</strong> · HTML · Tailwind CSS · Vanilla JS · GSAP · <a href="https://github.com/yahyaHashi/HoobaanConstructionCompany_Website">source</a></sub>
+      <a href="https://github.com/yahyaHashi/HoobaanConstructionCompany_Website"><strong>Hoobaan Construction ↗</strong></a><br>
+      <sub><strong>Construction company website</strong> · HTML · Tailwind CSS · Vanilla JS · GSAP</sub>
       <br><br>
       A five-page site for a Hargeisa builder — team, services, real project galleries, video showcases, and an “Adna Dhiso” brief that opens ready-to-send in WhatsApp.
     </td>
